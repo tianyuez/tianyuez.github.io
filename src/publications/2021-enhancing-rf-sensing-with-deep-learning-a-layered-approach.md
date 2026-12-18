@@ -6,5 +6,6 @@ year: 2021
 type: "Journal"
 tag: "Sensing"
 role: "First Author"
+pdf: "/assets/pdfs/2021-enhancing-rf-sensing-with-deep-learning-a-layered-approach.pdf"
 permalink: false
 ---

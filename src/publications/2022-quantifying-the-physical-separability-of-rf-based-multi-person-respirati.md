@@ -6,5 +6,6 @@ year: 2022
 type: "Conference"
 tag: "Health"
 role: "Co-first Author"
+pdf: "/assets/pdfs/2022-quantifying-the-physical-separability-of-rf-based-multi-person-respirati.pdf"
 permalink: false
 ---

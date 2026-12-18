@@ -6,5 +6,6 @@ year: 2024
 type: "Journal"
 tag: "Security"
 role: "Co-author"
+pdf: "/assets/pdfs/2024-muki-fi-multi-person-keystroke-inference-with-bfi-enabled-wi-fi-sensing.pdf"
 permalink: false
 ---

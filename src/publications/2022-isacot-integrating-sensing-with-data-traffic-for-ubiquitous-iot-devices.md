@@ -6,5 +6,6 @@ year: 2022
 type: "Journal"
 tag: "ISAC"
 role: "Co-author"
+pdf: "/assets/pdfs/2022-isacot-integrating-sensing-with-data-traffic-for-ubiquitous-iot-devices.pdf"
 permalink: false
 ---

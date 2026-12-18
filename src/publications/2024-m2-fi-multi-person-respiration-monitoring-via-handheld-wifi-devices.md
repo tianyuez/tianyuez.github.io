@@ -6,5 +6,6 @@ year: 2024
 type: "Conference"
 tag: "Health"
 role: "Co-author"
+pdf: "/assets/pdfs/2024-m2-fi-multi-person-respiration-monitoring-via-handheld-wifi-devices.pdf"
 permalink: false
 ---

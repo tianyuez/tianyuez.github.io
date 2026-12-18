@@ -33,32 +33,46 @@ selectedPublications:
     year: 2026
     tag: "Localization"
     role: "Corresponding Author"
+    pdf: "/assets/pdfs/2026-sray-super-resolution-wireless-indoor-localization-via-inverse-different.pdf"
   - title: "Weaponizing Reflectivity for Pointcloud Deception with Forged Invisible Geometries"
     authors: "Hengwei Chen, Menglan Hu, Tianyue Zheng"
     venue: "IEEE Symposium on Security and Privacy"
     year: 2026
     tag: "Security"
     role: "Corresponding Author"
+    pdf: "/assets/pdfs/2026-weaponizing-reflectivity-for-pointcloud-deception-with-forged-invisible-.pdf"
   - title: "RayLoc: Wireless Indoor Localization via Fully Differentiable Ray-tracing"
     authors: "Xueqiang Han, Tianyue Zheng, Menglan Hu, Chao Cai, Tony Xiao Han, Jun Luo"
     venue: "ACM UbiComp"
     year: 2026
     tag: "Localization"
     role: "Corresponding Author"
+    pdf: "/assets/pdfs/2026-rayloc-wireless-indoor-localization-via-fully-differentiable-ray-tracing.pdf"
   - title: "π-Jack: Physical-World Adversarial Attack on Monocular Depth Estimation with Perspective Hijacking"
     authors: "Tianyue Zheng, Jingzhi Hu, Rui Tan, Yinqian Zhang, Ying He, Jun Luo"
     venue: "USENIX Security"
     year: 2024
     tag: "Security"
     role: "First Author"
+    pdf: "/assets/pdfs/2024-jack-physical-world-adversarial-attack-on-monocular-depth-estimation-wit.pdf"
   - title: "AutoFed: Heterogeneity-Aware Federated Multimodal Learning for Robust Autonomous Driving"
     authors: "Tianyue Zheng, Ang Li, Zhe Chen, Hongbo Wang, Jun Luo"
     venue: "ACM MobiCom"
     year: 2023
     tag: "Edge AI"
     role: "First Author"
+    pdf: "/assets/pdfs/2023-autofed-heterogeneity-aware-federated-multimodal-learning-for-robust-aut.pdf"
 
 news:
+  - date: Dec 2026
+    text: Two papers accepted by IEEE INFOCOM 2027.
+    url: https://infocom2027.ieee-infocom.org/
+  - date: Dec 2026
+    text: One paper accepted by ACM Transactions on Sensor Networks.
+    url: https://doi.org/10.1145/3848626
+  - date: Nov 2026
+    text: Two papers accepted by ACM UbiComp 2027.
+    url: https://dl.acm.org/journal/imwut
   - date: Jul 2026
     text: One paper accepted by IEEE TMC.
     url: https://ieeexplore.ieee.org/document/11592642/
@@ -108,27 +122,47 @@ grants:
   - General Project of Guangdong Basic and Applied Basic Research Foundation · PI
   - General Project of Shenzhen Science and Technology Innovation Program · PI
   - Enterprise–University Joint Algorithm Pre-research Program · PI
+  - Huawei Outstanding Young Academic Talent Funding Project · PI
 
 talks:
   - High-Performance Wireless Sensing Driven by Physical AI and Foundation Models · Huawei Wireless Professor Forum
+  - Physical-Domain Super-Resolution Methods for Radio Frequency Sensing · Youth Annual Conference of Chinese Institute of Electronics
   - Algorithmic Sensing for Energy-Efficient Green Edge Computing · NRF FRC Green Edge Workshop
 
 awards:
   - year: "2026"
     title: Distinguished Reviewer
     detail: ACM Transactions on Sensor Networks
-  - year: "2025"
+  - year: "2026, 2025"
     title: World’s Top 2% Scientist
     detail: Stanford/Elsevier global citation ranking
+  - year: 2024–2027
+    title: Huawei Outstanding Young Academic Talent
+    detail: Huawei Talent Program
+  - year: "2024"
+    title: Shenzhen Overseas High-Level Talent
+    detail: Category C
   - year: "2023"
     title: Shenzhen Peacock Talent Program
     detail: Category C
   - year: "2023"
     title: ACM MobiSys Rising Star
     detail: ACM MobiSys
+  - year: "2022"
+    title: IEEE INFOCOM Student Grant
+    detail: IEEE Communications Society
   - year: 2019–2023
     title: Research Scholarship
     detail: Nanyang Technological University
+  - year: "2016"
+    title: Innovation and Entrepreneurship Competition
+    detail: Second Prize · Harbin Institute of Technology
+  - year: "2015"
+    title: Mathematical Contest in Modeling (MCM)
+    detail: Honorable Mention
+  - year: 2013–2017
+    title: Outstanding Student Scholarship
+    detail: Harbin Institute of Technology
 
 teaching:
   - period: 2025–Present

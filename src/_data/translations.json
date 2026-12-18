@@ -38,19 +38,51 @@
   "Embodied AI": "具身智能",
   "Wireless Sensing": "无线感知",
   "Mobile Computing": "移动计算",
-  "Sensing Security": "感知安全"
-  ,"Perception & Action": "感知与行动"
-  ,"Foundation Models": "基础模型"
-  ,"Autonomous Systems": "自主系统"
-  ,"Mobile Systems": "移动系统"
-  ,"Sensing System Security": "感知系统安全"
-  ,"Experience": "工作经历"
-  ,"Education": "教育经历"
-  ,"Grants & talks": "科研项目与报告"
-  ,"Service": "学术服务"
-  ,"Professional service": "专业服务"
-  ,"Alumni": "成员去向"
-    ,"archive.": "发表论文"
-  ,"A searchable record of work in physical AI, wireless sensing, mobile computing, and sensing security.": "物理人工智能、无线感知、移动计算与感知安全方向的可检索研究成果。"
-,"A searchable record of work in embodied AI, physical AI, mobile systems, and sensing-system security.": "具身智能、物理人工智能、移动系统与感知系统安全方向的可检索研究成果。"
+  "Sensing Security": "感知安全",
+  "Perception & Action": "感知与行动",
+  "Foundation Models": "基础模型",
+  "Autonomous Systems": "自主系统",
+  "Mobile Systems": "移动系统",
+  "Sensing System Security": "感知系统安全",
+  "Experience": "工作经历",
+  "Education": "教育经历",
+  "Grants & talks": "科研项目与报告",
+  "Service": "学术服务",
+  "Professional service": "专业服务",
+  "Alumni": "成员去向",
+  "archive.": "发表论文",
+  "A searchable record of work in physical AI, wireless sensing, mobile computing, and sensing security.": "物理人工智能、无线感知、移动计算与感知安全方向的可检索研究成果。",
+  "A searchable record of work in embodied AI, physical AI, mobile systems, and sensing-system security.": "具身智能、物理人工智能、移动系统与感知系统安全方向的可检索研究成果。",
+  "Two papers accepted by IEEE INFOCOM 2027.": "两篇论文被 IEEE INFOCOM 2027 录用。",
+  "One paper accepted by ACM Transactions on Sensor Networks.": "一篇论文被 ACM Transactions on Sensor Networks 录用。",
+  "Two papers accepted by ACM UbiComp 2027.": "两篇论文被 ACM UbiComp 2027 录用。",
+  "Huawei Outstanding Young Academic Talent Funding Project · PI": "华为优秀青年学术人才资助项目 · 负责人",
+  "Physical-Domain Super-Resolution Methods for Radio Frequency Sensing · Youth Annual Conference of Chinese Institute of Electronics": "射频感知的物理域超分辨方法 · 中国电子学会青年学术年会",
+  "Shenzhen Overseas High-Level Talent": "深圳市海外高层次人才",
+  "Category C": "C 类",
+  "ACM MobiSys Rising Star": "ACM MobiSys 新星奖",
+  "IEEE INFOCOM Student Grant": "IEEE INFOCOM 学生资助",
+  "IEEE Communications Society": "IEEE 通信学会",
+  "Nanyang Technological University": "南洋理工大学",
+  "Innovation and Entrepreneurship Competition": "创新创业大赛",
+  "Second Prize · Harbin Institute of Technology": "二等奖 · 哈尔滨工业大学",
+  "Mathematical Contest in Modeling (MCM)": "美国大学生数学建模竞赛（MCM）",
+  "Honorable Mention": "荣誉奖",
+  "Outstanding Student Scholarship": "优秀学生奖学金",
+  "Harbin Institute of Technology": "哈尔滨工业大学",
+  "Stanford/Elsevier global citation ranking": "斯坦福大学/爱思唯尔全球引用排名",
+  "Honors & Awards": "荣誉与奖项",
+  "Courses": "课程",
+  "Distinguished Reviewer": "杰出审稿人",
+  "World’s Top 2% Scientist": "全球前 2% 顶尖科学家",
+  "Shenzhen Peacock Talent Program": "深圳鹏城孔雀计划",
+  "Research Scholarship": "研究生奖学金",
+  "High-Performance Wireless Sensing Driven by Physical AI and Foundation Models · Huawei Wireless Professor Forum": "物理人工智能与基础模型驱动的高性能无线感知 · 华为无线教授论坛",
+  "Algorithmic Sensing for Energy-Efficient Green Edge Computing · NRF FRC Green Edge Workshop": "面向绿色边缘计算的算法感知 · NRF FRC 绿色计算研讨会",
+  "Youth Fund of National Natural Science Foundation of China · PI": "国家自然科学基金青年基金 · 负责人",
+  "General Project of Guangdong Basic and Applied Basic Research Foundation · PI": "广东省基础与应用基础研究基金面上项目 · 负责人",
+  "General Project of Shenzhen Science and Technology Innovation Program · PI": "深圳市科技计划面上项目 · 负责人",
+  "Enterprise–University Joint Algorithm Pre-research Program · PI": "校企联合算法预研项目 · 负责人",
+  "Huawei Outstanding Young Academic Talent": "华为优秀青年学术人才",
+  "Huawei Talent Program": "华为人才计划"
 }

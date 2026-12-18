@@ -6,5 +6,6 @@ year: 2025
 type: "Journal"
 tag: "Edge AI"
 role: "Co-author"
+pdf: "/assets/pdfs/2025-global-microservice-autoscaling-over-heterogeneous-edge-environments-for.pdf"
 permalink: false
 ---

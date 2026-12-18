@@ -6,5 +6,6 @@ year: 2023
 type: "Journal"
 tag: "Localization"
 role: "Co-author"
+pdf: "/assets/pdfs/2023-holofed-environment-adaptive-positioning-via-multi-band-reconfigurable-h.pdf"
 permalink: false
 ---

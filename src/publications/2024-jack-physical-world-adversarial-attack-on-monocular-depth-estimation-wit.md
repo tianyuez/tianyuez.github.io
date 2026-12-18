@@ -6,5 +6,6 @@ year: 2024
 type: "Conference"
 tag: "Security"
 role: "First Author"
+pdf: "/assets/pdfs/2024-jack-physical-world-adversarial-attack-on-monocular-depth-estimation-wit.pdf"
 permalink: false
 ---

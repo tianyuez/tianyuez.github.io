@@ -17,6 +17,9 @@ for (const file of files) {
   if (data.role !== undefined && !["First Author", "Co-first Author", "Corresponding Author", "First & Corresponding Author", "Co-author"].includes(data.role)) {
     errors.push(`${file}: invalid role '${data.role}'`);
   }
+  if (data.pdf !== undefined && !fs.existsSync(path.join("src", data.pdf.replace(/^\//, "")))) {
+    errors.push(`${file}: missing PDF file '${data.pdf}'`);
+  }
 }
 
 const site = yaml.load(fs.readFileSync("src/_data/site.yaml", "utf8"));
@@ -28,6 +31,9 @@ for (const [index, publication] of selected.entries()) {
   }
   if (!["First Author", "Corresponding Author", "First & Corresponding Author"].includes(publication.role)) {
     errors.push(`site.yaml: selectedPublications[${index}] must be first-author or corresponding-author work`);
+  }
+  if (publication.pdf !== undefined && !fs.existsSync(path.join("src", publication.pdf.replace(/^\//, "")))) {
+    errors.push(`site.yaml: selectedPublications[${index}] points to missing PDF '${publication.pdf}'`);
   }
 }
 if (errors.length) {

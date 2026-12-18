@@ -6,5 +6,6 @@ year: 2020
 type: "Conference"
 tag: "Sensing"
 role: "Co-author"
+pdf: "/assets/pdfs/2020-rf-net-a-unified-meta-learning-framework-for-rf-enabled-one-shot-human-a.pdf"
 permalink: false
 ---

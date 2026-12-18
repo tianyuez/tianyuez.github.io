@@ -6,5 +6,6 @@ year: 2025
 type: "Journal"
 tag: "Edge AI"
 role: "Corresponding Author"
+pdf: "/assets/pdfs/2025-fm-fi-2-0-foundation-model-for-cross-modal-multi-person-human-activity-r.pdf"
 permalink: false
 ---

@@ -6,5 +6,6 @@ year: 2021
 type: "Journal"
 tag: "Sensing"
 role: "Co-author"
+pdf: "/assets/pdfs/2021-rf-based-human-activity-recognition-using-signal-adapted-convolutional-n.pdf"
 permalink: false
 ---

@@ -6,5 +6,6 @@ year: 2024
 type: "Journal"
 tag: "Edge AI"
 role: "Co-author"
+pdf: "/assets/pdfs/2024-t-readi-transformer-powered-robust-and-efficient-multimodal-inference-fo.pdf"
 permalink: false
 ---

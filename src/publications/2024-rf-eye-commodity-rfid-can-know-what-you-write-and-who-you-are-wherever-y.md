@@ -6,5 +6,6 @@ year: 2024
 type: "Journal"
 tag: "Security"
 role: "Co-author"
+pdf: "/assets/pdfs/2024-rf-eye-commodity-rfid-can-know-what-you-write-and-who-you-are-wherever-y.pdf"
 permalink: false
 ---

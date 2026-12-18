@@ -6,5 +6,6 @@ year: 2026
 type: "Journal"
 tag: "Localization"
 role: "Corresponding Author"
+pdf: "/assets/pdfs/2026-sray-super-resolution-wireless-indoor-localization-via-inverse-different.pdf"
 permalink: false
 ---

@@ -6,5 +6,6 @@ year: 2023
 type: "Conference"
 tag: "Embodied AI"
 role: "Co-first Author"
+pdf: "/assets/pdfs/2023-ochid-fi-occlusion-robust-hand-pose-estimation-in-3d-via-rf-vision.pdf"
 permalink: false
 ---

@@ -6,5 +6,6 @@ year: 2022
 type: "Conference"
 tag: "ISAC"
 role: "Co-first Author"
+pdf: "/assets/pdfs/2022-core-lens-simultaneous-communication-and-object-recognition-with-disenta.pdf"
 permalink: false
 ---

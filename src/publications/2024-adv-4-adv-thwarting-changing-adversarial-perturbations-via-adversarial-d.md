@@ -6,5 +6,6 @@ year: 2024
 type: "Journal"
 tag: "Sensing"
 role: "First Author"
+pdf: "/assets/pdfs/2024-adv-4-adv-thwarting-changing-adversarial-perturbations-via-adversarial-d.pdf"
 permalink: false
 ---

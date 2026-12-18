@@ -6,5 +6,6 @@ year: 2022
 type: "Conference"
 tag: "ISAC"
 role: "Co-author"
+pdf: "/assets/pdfs/2022-integrating-monostatic-sensing-with-communication-for-iot.pdf"
 permalink: false
 ---

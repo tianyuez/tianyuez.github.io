@@ -6,5 +6,6 @@ year: 2026
 type: "Conference"
 tag: "Health"
 role: "Co-author"
+pdf: "/assets/pdfs/2026-earpcg-recovering-heart-sounds-from-in-ear-audio-via-physics-informed-ne.pdf"
 permalink: false
 ---

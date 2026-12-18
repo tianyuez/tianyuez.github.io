@@ -6,5 +6,6 @@ year: 2022
 type: "Journal"
 tag: "Security"
 role: "Co-author"
+pdf: "/assets/pdfs/2022-handkey-knocking-triggered-robust-vibration-signature-for-keyless-unlock.pdf"
 permalink: false
 ---

@@ -6,5 +6,6 @@ year: 2026
 type: "Conference"
 tag: "Security"
 role: "Corresponding Author"
+pdf: "/assets/pdfs/2026-weaponizing-reflectivity-for-pointcloud-deception-with-forged-invisible-.pdf"
 permalink: false
 ---

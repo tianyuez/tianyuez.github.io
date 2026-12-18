@@ -6,5 +6,6 @@ year: 2020
 type: "Conference"
 tag: "Health"
 role: "First Author"
+pdf: "/assets/pdfs/2020-v2ifi-in-vehicle-vital-sign-monitoring-via-compact-rf-sensing.pdf"
 permalink: false
 ---

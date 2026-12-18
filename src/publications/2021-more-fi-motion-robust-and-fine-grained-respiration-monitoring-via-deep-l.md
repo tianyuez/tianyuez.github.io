@@ -6,5 +6,6 @@ year: 2021
 type: "Conference"
 tag: "Health"
 role: "First Author"
+pdf: "/assets/pdfs/2021-more-fi-motion-robust-and-fine-grained-respiration-monitoring-via-deep-l.pdf"
 permalink: false
 ---
